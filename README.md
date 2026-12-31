@@ -1,3 +1,5 @@
+![ChunkSeal](assets/og-chunkseal.png)
+
 # ChunkSeal & ChunkSeal Forensics — Official Releases
 
 Official public releases hub, SHA-256 verification manifests, and issue tracker for **ChunkSeal** and **ChunkSeal Forensics**, built by **LIUHUI STUDIO / MrGratitudeMC**.
