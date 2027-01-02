@@ -4,11 +4,13 @@
 
 Official public releases hub, SHA-256 verification manifests, and issue tracker for **ChunkSeal** and **ChunkSeal Forensics**, built by **LIUHUI STUDIO / MrGratitudeMC**.
 
+> **Important Placement Warning / 防呆提醒**: `ChunkSeal-Forensics-CLI` and `ChunkSeal-Forensics-Desktop` are **standalone offline administrator apps** run locally via `java -jar` — **do NOT place inside server `plugins/`**!  
 > **Scope notice**: This repository hosts official public companion releases (`ChunkSeal Forensics` CLI / desktop packages), SHA-256 verification manifests, and the public bug/feature issue tracker. Core server plugin source code is maintained privately.
 
 ## Official Links
 
-- **Website & Pure Docs**: https://mrgratitudemc.com/guide/ (Product overview: https://mrgratitudemc.com/chunkseal/)
+- **Website & Tree Tutorials**: [Product Page](https://mrgratitudemc.com/chunkseal/) · [Tree Guide (EN)](https://mrgratitudemc.com/wiki/chunkseal/) · [中文树状图文教程](https://mrgratitudemc.com/zh/wiki/chunkseal/)
+- **Patreon & Afdian**: [Patreon](https://www.patreon.com/c/MrGratitudeMC) · [爱发电 (CN)](https://ifdian.net/a/MrGratitudeMC)
 - **ChunkSeal Free (SpigotMC)**: https://www.spigotmc.org/resources/chunkseal-stop-silent-world-downloading-map-theft.142034/
 - **ChunkSeal Free (MineBBS)**: https://www.minebbs.com/resources/chunkseal-paper-folia-x.19533/
 - **Commercial Store (Creem — Pro & Studio)**: https://www.creem.io/stores/mrgratitudemc
